@@ -1,0 +1,15 @@
+{
+  "team": "Mon équipe",
+  "players": [
+    { "name": "Joueuse 1", "number": "1" },
+    { "name": "Joueuse 2", "number": "2" },
+    { "name": "Joueuse 3", "number": "3" },
+    { "name": "Joueuse 4", "number": "4" },
+    { "name": "Joueuse 5", "number": "5" },
+    { "name": "Joueuse 6", "number": "6" },
+    { "name": "Joueuse 7", "number": "7" },
+    { "name": "Joueuse 8", "number": "8" },
+    { "name": "Joueuse 9", "number": "9" },
+    { "name": "Joueuse 10", "number": "10" }
+  ]
+}
