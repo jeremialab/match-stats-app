@@ -1,3 +1,9 @@
 node_modules
 dist
 .DS_Store
+
+# Studio app (sous-dossier)
+.env
+**/routeTree.gen.ts
+**/.output
+studio/.mistral/cache
