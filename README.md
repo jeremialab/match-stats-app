@@ -1,12 +1,12 @@
 # Feuille de match handball
 
-Application web (React + Vite + Tailwind) pour suivre des matchs de handball en direct au bord du terrain : score, buteuses, pénaltys, gardienne par tiers-temps, graphique des buteuses, récapitulatif copiable.
+Application web (React + Vite + Tailwind) pour suivre des matchs de handball en direct au bord du terrain : score, buteur(euse)s, pénaltys, gardien(ne) par tiers-temps, graphique des buteur(euse)s, récapitulatif copiable.
 
 ## Confidentialité
 
-Le code source et le fichier `players.example.json` sont **100% génériques** : aucune équipe, aucun prénom, aucun numéro n'y figure. Chaque appareil configure son équipe et sa liste de joueuses via le JSON d'import (carte « Buteuses » → « Importer / exporter la configuration »), stocké uniquement dans le localStorage du navigateur. Publier ce dépôt en public ne divulue donc aucune donnée personnelle. **Ne committez jamais votre vrai JSON de joueuses dans un dépôt public.**
+Le code source et le fichier `players.example.json` sont **100% génériques** : aucune équipe, aucun prénom, aucun numéro n'y figure. Chaque appareil configure son équipe et sa liste de joueur(euse)s via le JSON d'import (carte « Buteur(euse)s » → « Importer / exporter la configuration »), stocké uniquement dans le localStorage du navigateur. Publier ce dépôt en public ne divulue donc aucune donnée personnelle. **Ne committez jamais votre vrai JSON de joueur(euse)s dans un dépôt public.**
 
-## Configuration (équipe + joueuses)
+## Configuration (équipe + joueur(euse)s)
 
 Format du JSON d'import (voir `players.example.json`) :
 

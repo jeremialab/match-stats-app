@@ -214,7 +214,7 @@ export default function App() {
     );
     if (scorerList.length > 0) {
       lines.push(
-        "Buteuses : " +
+        "Buteur(euse)s : " +
           scorerList
             .map(
               (s) =>
@@ -226,12 +226,12 @@ export default function App() {
       );
     }
     lines.push(
-      "Gardiennes (buts concédés) : " +
+      "Gardien(ne)s (buts concédés) : " +
         [1, 2, 3]
           .map((p) => {
             const kp = players.find((pl) => pl.id === keepers[p]);
             const c = periodConceded(p);
-            const label = kp ? kp.name : "gardienne à définir";
+            const label = kp ? kp.name : "gardien(ne) à définir";
             return `${label} : ${c} but${c > 1 ? "s" : ""} concédé${c > 1 ? "s" : ""} (T${p})`;
           })
           .join(" ; ")
@@ -294,7 +294,7 @@ export default function App() {
 
         <section className="rounded-xl bg-white shadow px-4 py-4">
           <h2 className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Gardienne du tiers-temps {period}
+            Gardien(ne) du tiers-temps {period}
           </h2>
           <div className="mt-2 flex flex-col gap-2">
             <select
@@ -302,7 +302,7 @@ export default function App() {
               onChange={(e) => setKeeperFor(period, e.target.value)}
               className="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm bg-white"
             >
-              <option value="">Sélectionner la gardienne</option>
+              <option value="">Sélectionner le gardien(ne)</option>
               {players.map((p) => (
                 <option key={p.id} value={p.id}>
                   {p.name}
@@ -329,7 +329,7 @@ export default function App() {
 
         <section className="rounded-xl bg-white shadow px-4 py-4">
           <h2 className="text-sm font-bold uppercase tracking-wide text-slate-500">
-            Buteuses : touchez pour créditer un but
+            Buteur(euse)s : touchez pour créditer un but
           </h2>
           <div className="mt-2 space-y-2">
             {players.map((p) => {
@@ -376,7 +376,7 @@ export default function App() {
                         ) : null}
                         {isKeeper ? (
                           <span className="ml-2 rounded bg-red-100 px-1.5 py-0.5 text-xs font-bold text-red-700">
-                            gardienne T{period}
+                            gardien(ne) T{period}
                           </span>
                         ) : null}
                       </button>
@@ -418,7 +418,7 @@ export default function App() {
             <input
               value={newName}
               onChange={(e) => setNewName(e.target.value)}
-              placeholder="Prénom nouvelle joueuse"
+              placeholder="Prénom joueur(euse)"
               className="flex-1 rounded-lg border border-slate-300 px-3 py-2.5 text-sm"
             />
             <input
@@ -436,7 +436,7 @@ export default function App() {
           </div>
           <details className="mt-3">
             <summary className="cursor-pointer select-none text-xs text-slate-500">
-              Importer / exporter la configuration (équipe + joueuses, JSON)
+              Importer / exporter la configuration (équipe + joueur(euse)s, JSON)
             </summary>
             <textarea
               value={listBox}
@@ -460,7 +460,7 @@ export default function App() {
               </button>
             </div>
             <p className="mt-1 text-xs text-slate-500">
-              Sert à transférer équipe + joueuses d'un appareil à l'autre. Ce JSON contient des
+              Sert à transférer équipe + joueur(euse)s d'un appareil à l'autre. Ce JSON contient des
               données personnelles : il reste sur cet appareil uniquement, ne le publiez pas.
             </p>
           </details>
@@ -494,7 +494,7 @@ export default function App() {
           </div>
           {confirmReset ? (
             <p className="mt-2 text-xs text-red-700">
-              Attention : cette action efface tous les événements et gardiennes du match en cours.
+              Attention : cette action efface tous les événements et gardien(ne)s du match en cours.
             </p>
           ) : null}
         </section>
@@ -551,7 +551,7 @@ export default function App() {
                 return (
                   <div key={p} className="flex items-center justify-between text-sm">
                     <span className="font-medium">
-                      {kp ? kp.name : "Gardienne à définir"} (T{p})
+                      {kp ? kp.name : "Gardien(ne) à définir"} (T{p})
                     </span>
                     <span className="tabular-nums text-red-700">
                       {c} but{c > 1 ? "s" : ""} concédé{c > 1 ? "s" : ""}
